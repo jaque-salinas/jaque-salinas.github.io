@@ -1,4 +1,4 @@
-/* Jaqui Salinas — hub de lujo: negro profundo, marfil, dorado fino y burdeos */
+/* Jaqui Salinas — hub sensual: negro profundo, marfil y rojos intensos */
 :root{
   --bg:#0c0a09;
   --bg2:#12100e;
@@ -6,19 +6,19 @@
   --ivory:#f4ead8;
   --text:#efe7d6;
   --muted:#b8ab90;
-  --gold:#c9a96a;
-  --gold-soft:rgba(201,169,106,.45);
-  --gold-faint:rgba(201,169,106,.18);
-  --wine:#6e1423;
-  --wine-soft:#8a1f31;
-  --line:rgba(201,169,106,.28);
+  --gold:#e10600;
+  --gold-soft:rgba(224,6,0,.55);
+  --gold-faint:rgba(224,6,0,.22);
+  --wine:#a4131f;
+  --wine-soft:#d90429;
+  --line:rgba(224,6,0,.35);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;font-weight:300;line-height:1.7;letter-spacing:.01em}
 h1,h2,h3,.logo,.quote{font-family:'Cormorant Garamond','Playfair Display',Georgia,serif;font-weight:500}
 a{color:var(--gold)}
-::selection{background:var(--gold);color:#14100a}
+::selection{background:var(--gold);color:#ffffff}
 
 /* Navegación */
 .nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 28px;background:rgba(12,10,9,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
@@ -29,7 +29,7 @@ a{color:var(--gold)}
 .menu a:hover{color:var(--gold)}
 
 /* Hero */
-.hero{padding:78px 22px 60px;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(110,20,35,.32),transparent 62%),radial-gradient(ellipse at 50% 110%,rgba(201,169,106,.10),transparent 55%),var(--bg2)}
+.hero{padding:78px 22px 60px;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(224,6,0,.38),transparent 62%),radial-gradient(ellipse at 50% 110%,rgba(224,6,0,.16),transparent 55%),var(--bg2)}
 .kicker{color:var(--gold);font-size:.8rem;letter-spacing:.42em;text-transform:uppercase;margin-bottom:26px;font-weight:400}
 .avatar{width:210px;height:262px;object-fit:cover;border-radius:50% 50% 8px 8px;border:1px solid var(--gold);outline:1px solid var(--gold-faint);outline-offset:8px;margin:0 auto 30px;display:block;box-shadow:0 24px 60px rgba(0,0,0,.55)}
 .hero h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;letter-spacing:.08em;font-weight:500;color:var(--ivory)}
@@ -42,10 +42,10 @@ a{color:var(--gold)}
 .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
 
 /* Botones */
-.btn{display:inline-block;padding:14px 30px;border-radius:2px;text-decoration:none;font-family:'Jost',sans-serif;font-weight:400;font-size:.86rem;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--gold);color:#14100a;background:var(--gold);transition:all .25s ease}
+.btn{display:inline-block;padding:14px 30px;border-radius:2px;text-decoration:none;font-family:'Jost',sans-serif;font-weight:400;font-size:.86rem;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--gold);color:#ffffff;background:var(--gold);transition:all .25s ease}
 .btn:hover{background:transparent;color:var(--gold)}
 .btn.ghost{background:transparent;color:var(--gold)}
-.btn.ghost:hover{background:var(--gold);color:#14100a}
+.btn.ghost:hover{background:var(--gold);color:#ffffff}
 .btn.wine{background:var(--wine);border-color:var(--wine);color:var(--ivory)}
 .btn.wine:hover{background:transparent;color:var(--ivory);border-color:var(--wine-soft)}
 
@@ -64,7 +64,7 @@ section .sub{color:var(--muted);margin-bottom:28px;max-width:680px;font-size:1.0
 .card h3 em{color:var(--gold);font-style:italic}
 .card p{color:var(--muted);font-size:.96rem}
 .card.winecard{border-top:2px solid var(--wine)}
-.card.winecard h3 em{color:#c98a94}
+.card.winecard h3 em{color:#ff9a9a}
 .card .btn{margin-top:16px;padding:11px 22px;font-size:.78rem}
 
 /* Galería */
@@ -75,7 +75,7 @@ section .sub{color:var(--muted);margin-bottom:28px;max-width:680px;font-size:1.0
 
 /* Aviso / nota */
 .badge{display:inline-block;padding:5px 14px;border:1px solid var(--gold);color:var(--gold);border-radius:2px;font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;margin-bottom:12px}
-.note{background:#1c1214;border:1px solid rgba(138,31,49,.55);border-radius:4px;padding:20px;color:#e8c9c9}
+.note{background:#1c1214;border:1px solid rgba(224,6,0,.55);border-radius:4px;padding:20px;color:#e8c9c9}
 .note b{color:#fff}
 .age{font-size:2rem;border:1px solid var(--gold);border-radius:50%;width:92px;height:92px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:var(--gold);font-family:'Cormorant Garamond',serif;font-weight:600}
 
