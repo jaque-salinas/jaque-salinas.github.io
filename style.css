@@ -91,3 +91,44 @@ footer a{color:var(--gold);text-decoration:none}
 }
 
 .hero-quote{max-width:520px;margin:0 auto 26px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.3rem;line-height:1.5;color:var(--gold)}
+
+/* ===== Animación cálida + cursor J (añadido 2026-12-07) ===== */
+
+/* Cursor personalizado: letra J serif roja (#e10600) con fino filete marfil
+   para que se vea también sobre fondos rojos. Fondo transparente. */
+:root{
+  --cursor-j:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Ctext x='16' y='25' font-family='Georgia,Times New Roman,serif' font-size='27' font-style='italic' fill='%23e10600' stroke='%23f4ead8' stroke-width='0.7' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E") 16 16, auto;
+}
+html,body,a,button,.card,.gallery figure{cursor:var(--cursor-j)}
+
+/* Entrada suave del hero */
+@keyframes heroFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero{animation:heroFade .9s ease both}
+
+/* Flotación suave del retrato del hero */
+@keyframes floatSoft{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.avatar{animation:floatSoft 5.5s ease-in-out infinite}
+
+/* Reveal al hacer scroll (solo cuando hay JS: la clase .js la pone el
+   script del <head>; sin JS todo queda visible, nada se tapa) */
+html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+html.js .reveal.visible{opacity:1;transform:none}
+/* Escalón cálido dentro de las rejillas */
+html.js .grid .card:nth-child(2),html.js .gallery figure:nth-child(2){transition-delay:.08s}
+html.js .grid .card:nth-child(3),html.js .gallery figure:nth-child(3){transition-delay:.16s}
+html.js .grid .card:nth-child(4){transition-delay:.24s}
+html.js .grid .card:nth-child(5){transition-delay:.32s}
+
+/* Hover con elevación en tarjetas y galería */
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.gallery figure{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.gallery figure:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.5);border-color:var(--gold-soft)}
+.gallery img{transition:transform .6s ease}
+.gallery figure:hover img{transform:scale(1.03)}
+
+/* Respeto a quien prefiere menos movimiento: todo visible y quieto */
+@media (prefers-reduced-motion: reduce){
+  html.js .reveal{opacity:1;transform:none;transition:none}
+  .hero,.avatar{animation:none}
+  .card,.gallery figure,.gallery img{transition:none}
+}

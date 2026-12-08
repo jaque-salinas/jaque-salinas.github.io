@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 <header class="nav"><a class="logo" href="#top">JAQUI <span>SALINAS</span></a><nav class="menu"><a href="#proyectos">Mis páginas</a><a href="#amigas">Páginas amigas</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></nav></header>
@@ -26,11 +27,11 @@
 </section>
 <section id="proyectos"><h2>Todas mis páginas públicas</h2><p class="sub">Elige por dónde empezamos. Cada página, un mundo distinto, con la misma elegancia.</p>
 <div class="grid">
-<div class="card"><h3>Terapeuta</h3><p>Psicología y desarrollo personal: terapia individual, de pareja y familiar.</p><p style="margin-top:12px"><a class="btn ghost" href="https://jaque-salinas.github.io/jaquisalinasterapeuta.github.io/">Ir a Terapeuta →</a></p></div>
-<div class="card winecard"><h3>Seguros</h3><p>Auto, retiro, gastos médicos, vida y segubecas. Asesoría personal por WhatsApp.</p><p style="margin-top:12px"><a class="btn ghost" href="https://jaque-salinas.github.io/jaquisalinasseguros.github.io/">Ir a Seguros →</a></p></div>
-<div class="card"><h3>Modelos</h3><p>Modelaje y marketing en movimiento. Sesiones, editorial y marca personal.</p><p style="margin-top:12px"><a class="btn ghost" href="https://jaque-salinas.github.io/jaquisalinasmodelos.github.io/">Ir a Modelos →</a></p></div>
+<div class="card"><h3>Terapeuta</h3><p>Psicología y desarrollo personal: terapia individual, de pareja y familiar.</p><p style="margin-top:12px"><a class="btn ghost" href="https://jaque-salinas.github.io/jaquisalinasterapeuta/">Ir a Terapeuta →</a></p></div>
+<div class="card winecard"><h3>Seguros</h3><p>Auto, retiro, gastos médicos, vida y segubecas. Asesoría personal por WhatsApp.</p><p style="margin-top:12px"><a class="btn ghost" href="https://jaque-salinas.github.io/jaquisalinasseguros/">Ir a Seguros →</a></p></div>
+<div class="card"><h3>Modelos</h3><p>Modelaje y marketing en movimiento. Sesiones, editorial y marca personal.</p><p style="margin-top:12px"><a class="btn ghost" href="https://jaque-salinas.github.io/jaquisalinasmodelos/">Ir a Modelos →</a></p></div>
 <div class="card winecard"><h3>Jaqui Salinas <em>— Página personal</em></h3><p>Mi página personal: todo sobre mí en un solo lugar, con elegancia y seguridad.</p><p style="margin-top:12px"><a class="btn ghost" href="https://jaque-salinas.github.io/jaquisalinas-personal/">Ir a mi página personal →</a></p></div>
-<div class="card"><h3>Running Club</h3><p>Carreras 5K cada mes. Correr juntas, a nuestro ritmo. Para todos los niveles.</p><p style="margin-top:12px"><a class="btn ghost" href="https://jaque-salinas.github.io/jaquirunningclub.github.io/">Ir a Running Club →</a></p></div>
+<div class="card"><h3>Running Club</h3><p>Carreras 5K cada mes. Correr juntas, a nuestro ritmo. Para todos los niveles.</p><p style="margin-top:12px"><a class="btn ghost" href="https://jaque-salinas.github.io/jaquirunningclub/">Ir a Running Club →</a></p></div>
 </div>
 <p style="margin-top:20px"><a class="btn ghost" href="https://github.com/jaque-salinas?tab=repositories">Ver todos mis repositorios públicos en GitHub →</a></p>
 <p class="sub" style="margin-top:12px">Ahí están también mis repos públicos OpenCommunity y los open-* de referencia, que no son páginas.</p>
@@ -57,5 +58,21 @@
 <p>WhatsApp <a href="https://wa.me/522221169215?text=Hola%20Jaqui%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n">+52 222 116 9215</a> · <a href="mailto:jaqueline.salinas.seguros@gmail.com">jaqueline.salinas.seguros@gmail.com</a> · TikTok <a href="https://www.tiktok.com/@jaquesalinaszarat" target="_blank" rel="noopener">@jaquesalinaszarat</a></p>
 <p>Diseño inspirado en <a href="https://github.com/tec-girl" target="_blank" rel="noopener">Tec Girl, mi mentora</a> · <a href="https://github.com/jaque-salinas" target="_blank" rel="noopener">GitHub — jaque-salinas</a></p>
 </footer>
+<script>
+(function(){
+  var els = document.querySelectorAll('main section:not(.hero), .card, .gallery figure, footer');
+  els.forEach(function(el){ el.classList.add('reveal'); });
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(el){ el.classList.add('visible'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
 </body>
 </html>
