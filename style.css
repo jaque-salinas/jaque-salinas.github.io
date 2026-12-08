@@ -132,3 +132,13 @@ html.js .grid .card:nth-child(5){transition-delay:.32s}
   .hero,.avatar{animation:none}
   .card,.gallery figure,.gallery img{transition:none}
 }
+
+/* ===== Selector de idioma (ES · EN · DE · PT · ZH) ===== */
+.lang-switch{display:flex;gap:6px;align-items:center}
+.lang-switch button{font-family:'Jost',sans-serif;font-size:.72rem;font-weight:500;letter-spacing:.14em;padding:6px 9px;background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:2px;transition:all .25s ease}
+.lang-switch button:hover{color:var(--ivory);border-color:var(--gold-soft)}
+.lang-switch button.active{background:var(--gold);border-color:var(--gold);color:#fff}
+@media(max-width:600px){
+  .nav{flex-wrap:wrap;gap:10px}
+  .lang-switch{margin-left:auto}
+}
